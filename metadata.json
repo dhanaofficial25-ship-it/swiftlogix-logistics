@@ -1,0 +1,6 @@
+{
+  "name": "SwiftLogix Logistics",
+  "description": "Premium enterprise logistics, trucking, tracking, and supply chain management portal with real-time tracking, customer dashboard, admin analytics, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

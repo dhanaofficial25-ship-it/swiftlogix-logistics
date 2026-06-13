@@ -1,0 +1,332 @@
+{
+  "users": [
+    {
+      "id": "usr-01",
+      "name": "John Doe",
+      "email": "user@swiftlogix.com",
+      "password": "password123",
+      "role": "customer"
+    },
+    {
+      "id": "usr-admin",
+      "name": "Global Ops Administrator",
+      "email": "admin@swiftlogix.com",
+      "password": "password123",
+      "role": "admin"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "SLX-8012-US",
+      "customerName": "Acme Electronics Corp",
+      "customerId": "usr-01",
+      "pickupLocation": "Los Angeles Port, CA",
+      "deliveryLocation": "Dallas Distribution Center, TX",
+      "cargoType": "High-Density Semiconductors",
+      "weight": 12500,
+      "serviceType": "express",
+      "status": "in_transit",
+      "estimatedDelivery": "2026-06-16T18:00:00Z",
+      "currentLat": 33.742,
+      "currentLng": -106.18,
+      "routeCoordinates": [
+        [
+          33.742,
+          -118.261
+        ],
+        [
+          33.52,
+          -112.074
+        ],
+        [
+          33.742,
+          -106.18
+        ],
+        [
+          32.776,
+          -96.797
+        ]
+      ],
+      "cost": 4850,
+      "timestamp": "2026-06-12T08:30:00Z",
+      "history": [
+        {
+          "id": "ev-1",
+          "timestamp": "2026-06-12T09:00:00Z",
+          "location": "Los Angeles Port, CA",
+          "status": "pending",
+          "description": "Shipment registered, container assigned and manifested."
+        },
+        {
+          "id": "ev-2",
+          "timestamp": "2026-06-12T14:30:00Z",
+          "location": "Los Angeles Port, CA",
+          "status": "dispatched",
+          "description": "Departed Port Facility via Double-Stack Rail Partner."
+        },
+        {
+          "id": "ev-3",
+          "timestamp": "2026-06-13T06:15:00Z",
+          "location": "Tucson Rail Yard, AZ",
+          "status": "in_transit",
+          "description": "Routine inspection passed. Carrier crew swap completed."
+        }
+      ]
+    },
+    {
+      "id": "SLX-2490-EU",
+      "customerName": "Global Pharmaceuticals Gmbh",
+      "customerId": "usr-01",
+      "pickupLocation": "Frankfurt Cargo Terminal (FRA), Germany",
+      "deliveryLocation": "Le Havre Marine Port, France",
+      "cargoType": "Temperature-Controlled Vaccines",
+      "weight": 1200,
+      "serviceType": "express",
+      "status": "delivered",
+      "estimatedDelivery": "2026-06-12T15:00:00Z",
+      "currentLat": 49.494,
+      "currentLng": 0.101,
+      "routeCoordinates": [
+        [
+          50.033,
+          8.57
+        ],
+        [
+          48.856,
+          2.352
+        ],
+        [
+          49.494,
+          0.101
+        ]
+      ],
+      "cost": 3200,
+      "timestamp": "2026-06-11T05:00:00Z",
+      "history": [
+        {
+          "id": "ev-01",
+          "timestamp": "2026-06-11T06:00:00Z",
+          "location": "Frankfurt Air Cargo Terminal",
+          "status": "dispatched",
+          "description": "Cold-chain secure container loaded onto refrigerated express van."
+        },
+        {
+          "id": "ev-02",
+          "timestamp": "2026-06-11T21:00:00Z",
+          "location": "Paris Gateway Logistics",
+          "status": "in_transit",
+          "description": "GPS tracked temperature -3.2°C (nominal). Driver rest break."
+        },
+        {
+          "id": "ev-03",
+          "timestamp": "2026-06-12T14:48:00Z",
+          "location": "Le Havre Marine Port, France",
+          "status": "delivered",
+          "description": "Signature received. Refrigerated cargo successfully transferred to vaccine container ship."
+        }
+      ]
+    },
+    {
+      "id": "SLX-5211-AS",
+      "customerName": "John Doe",
+      "customerId": "usr-01",
+      "pickupLocation": "Shanghai Pudong Cargo Hub, China",
+      "deliveryLocation": "Sydney Kingsford Airport, Australia",
+      "cargoType": "Consumer Tech Equipment",
+      "weight": 450,
+      "serviceType": "saver",
+      "status": "dispatched",
+      "estimatedDelivery": "2026-06-18T12:00:00Z",
+      "currentLat": 31.144,
+      "currentLng": 121.808,
+      "routeCoordinates": [
+        [
+          31.144,
+          121.808
+        ],
+        [
+          -33.946,
+          151.177
+        ]
+      ],
+      "cost": 1420,
+      "timestamp": "2026-06-13T01:00:00Z",
+      "history": [
+        {
+          "id": "ev-51",
+          "timestamp": "2026-06-13T02:30:00Z",
+          "location": "Shanghai Pudong, China",
+          "status": "pending",
+          "description": "Cargo packaged and cleared by export customs."
+        },
+        {
+          "id": "ev-52",
+          "timestamp": "2026-06-13T07:00:00Z",
+          "location": "Shanghai Pudong Terminal 2",
+          "status": "dispatched",
+          "description": "Placed on holding area. Queued for standard cargo loading."
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "QT-5034",
+      "name": "Mark Johnson",
+      "email": "mjohnson@techbuild.org",
+      "phone": "+1 415-883-9921",
+      "pickupLocation": "Seattle Port Terminal, WA",
+      "deliveryLocation": "Salt Lake City Warehouse, UT",
+      "cargoType": "Rack Servers & Server Chassis",
+      "weight": 3400,
+      "volume": 12,
+      "serviceType": "standard",
+      "estimatedCost": 1850,
+      "status": "approved",
+      "timestamp": "2026-06-12T14:22:11Z"
+    },
+    {
+      "id": "QT-5035",
+      "name": "Elena Rostova",
+      "email": "elena@vostokgoods.eu",
+      "phone": "+49 172-883210",
+      "pickupLocation": "Rotterdam Marine Port, Netherlands",
+      "deliveryLocation": "Munich Industrial Park, Germany",
+      "cargoType": "Organic Food Products",
+      "weight": 8500,
+      "volume": 24,
+      "serviceType": "express",
+      "estimatedCost": 3100,
+      "status": "pending",
+      "timestamp": "2026-06-12T23:45:00Z"
+    }
+  ],
+  "fleet": [
+    {
+      "id": "FL-101",
+      "name": "Titan XL-400 Super Freighter",
+      "type": "Heavy Truck",
+      "capacity": "25 Metric Tons",
+      "licensePlate": "CA-983D-SLX",
+      "status": "transit",
+      "fuelEfficiency": "7.2 mpg",
+      "image": "heavy_truck_titan",
+      "description": "Class 8 heavy-haul semi-trailer truck featuring advanced driver assistance, custom cold-chain insulation, and real-time fuel optimizing telemetry."
+    },
+    {
+      "id": "FL-102",
+      "name": "Stellar Jet B747-8F Cargo",
+      "type": "Cargo Jet",
+      "capacity": "140 Metric Tons",
+      "licensePlate": "N982SL-AIR",
+      "status": "active",
+      "fuelEfficiency": "2.8 kg/km",
+      "image": "cargo_jet",
+      "description": "Dedicated intercontinental heavy jet freighter with fully nose-loading capabilities, climate-controlled sub-compartments, and trans-oceanic autonomy features."
+    },
+    {
+      "id": "FL-103",
+      "name": "Cruiser Oceanic Giant",
+      "type": "Ocean Vessel",
+      "capacity": "18,000 TEU",
+      "licensePlate": "IMO 9781122",
+      "status": "transit",
+      "fuelEfficiency": "38 tons/day",
+      "image": "ocean_freight_vessel",
+      "description": "Ultra Large Container Vessel serving Trans-Pacific trade lanes. Engineered with an eco-designed bow and high-efficiency hybrid propulsion system."
+    },
+    {
+      "id": "FL-104",
+      "name": "Rapid Transit EV-800",
+      "type": "Cargo Van",
+      "capacity": "3.5 Metric Tons",
+      "licensePlate": "NY-0221-SLX",
+      "status": "active",
+      "fuelEfficiency": "1.2 kWh/mile",
+      "image": "cargo_van_ev",
+      "description": "Full-electric zero-emission city sprinter van optimized for last-mile logistics, automatic route scheduling, and smart keyless compartment entry."
+    }
+  ],
+  "careers": [
+    {
+      "id": "job-01",
+      "title": "Interstate Heavy Truck Captain (CDL-A)",
+      "department": "Road Logistics Operations",
+      "location": "Houston, TX Hub (Hybrid Logistics)",
+      "type": "Full-time",
+      "experience": "3+ Years Driving",
+      "description": "We are seeking safety-first elite drivers to pilot modern smart-truck carriers across the central transportation corridors. SwiftLogix offers top-tier mileage rates, modern fleets, and excellent medical perks.",
+      "requirements": [
+        "Valid CDL Class A license with endorsements",
+        "Clean DMV record with zero infractions last 3 years",
+        "Experience operating telematics-enabled heavy vehicles",
+        "Passing screening checks and drug test protocol"
+      ]
+    },
+    {
+      "id": "job-02",
+      "title": "Terminal Dispatch Coordinator",
+      "department": "Air Cargo & Freight Planning",
+      "location": "Chicago O'Hare (ORD) Hub",
+      "type": "Full-time",
+      "experience": "2+ Years in Air Cargo",
+      "description": "Coordinate load manifestations, carrier routes, and real-time dispatch systems for heavy air freighters. You will oversee critical scheduling interfaces and coordinate with ground operations teams.",
+      "requirements": [
+        "Familiarity with aviation cargo scheduling and documentation",
+        "Robust problem-solving capacity under dynamic airport constraints",
+        "Experienced in logistics CRM tools (Cargowise, SAP, or proprietary systems)",
+        "Stellar communication and leadership skills"
+      ]
+    },
+    {
+      "id": "job-03",
+      "title": "Global Supply Chain Account Lead",
+      "department": "Accounts & Client Care",
+      "location": "London Regional Office, UK",
+      "type": "Full-time",
+      "experience": "5+ Years Relationship Management",
+      "description": "Guide enterprise healthcare, retail, and tech conglomerates through complex custom shipping agreements. You will curate supply chain paths and optimize transport cost calculations.",
+      "requirements": [
+        "Bachelor's degree in Supply Chain, International Business, or similar",
+        "Proven success handling enterprise corporate accounts >$1M annually",
+        "Deep knowledge of multi-modal routing, customs tariffs, and maritime law"
+      ]
+    }
+  ],
+  "applications": [],
+  "blogs": [
+    {
+      "id": "bg-01",
+      "title": "Charting Green Paths: The Electrification of Last-Mile Delivery",
+      "excerpt": "How SwiftLogix is transforming urban logistics with the deployment of our custom rapid EV-sprinters and localized consolidation centers.",
+      "content": "As cities worldwide enforce stricter carbon regulation and localized low-emission boundaries, logistics companies face a structural pivot. Last-mile carrier services account for nearly 29% of urban particulate emissions. In this deep dive, we explore how SwiftLogix is scaling a 100% full-electric light vehicle fleet. We cover our localized micro-consolidation hubs that load EV-vans in outer radii, routing algorithms that minimize braking energy, and the financial returns of adopting electric drivetrains over fossil counterparts.",
+      "category": "Eco-friendly",
+      "author": "Director of Sustainable Logistics",
+      "date": "June 11, 2026",
+      "image": "blog_green_logistics",
+      "readTime": "6 min read"
+    },
+    {
+      "id": "bg-02",
+      "title": "The Semiconductor Logistics Puzzle: Escaping the Supply Choke",
+      "excerpt": "Advanced cargo temperature controls and dynamic multi-modal rail routing to dodge coastal port bottlenecks.",
+      "content": "Extreme semiconductor sensitivities require ultra-stable humidity and temperature locks. A single thermal cycle can invalidate over a million dollars worth of wafer components. By orchestrating a hybrid Air-to-Double-Rail strategy, SwiftLogix bypasses heavily backlogged maritime ports on the West Coast. This article outlines the telemetry setups of our climate chambers and explains how custom railway swaps are arranged on active trans-continental routes to shrink transit down by as much as eight business days.",
+      "category": "Supply Chain",
+      "author": "Head of Tech Cargo Division",
+      "date": "June 08, 2026",
+      "image": "blog_semiconductor",
+      "readTime": "9 min"
+    },
+    {
+      "id": "bg-03",
+      "title": "Predictive Analytics in Global Trucking Yards",
+      "excerpt": "Leveraging machine learning to predict container dwell times and avoid high demurrage charges.",
+      "content": "Containers sitting idle in marine yards incur massive, preventable cost penalties. Demurrage and detention fees pile up when container pickups slip. Through predictive yard analytics (PYA), SwiftLogix gauges custom-clearance dwell times using historical congestion and port labor schedules. This lets dispatchers summon drivers to terminal gates the exact minute cargo clears status, driving our dwell cost down by an industry-leading 34%.",
+      "category": "Tech",
+      "author": "V.P. of Logistics Tech",
+      "date": "May 29, 2026",
+      "image": "blog_analytics",
+      "readTime": "5 min"
+    }
+  ]
+}
